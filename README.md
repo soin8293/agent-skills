@@ -39,6 +39,10 @@ python -B -m unittest discover -s skills/website-release-checks/scripts -p "test
 - Context Keeper gives agents current project decisions and constraints with source links. [Repository and setup](https://github.com/soin8293/context-keeper)
 - Workflow Creator turns project instructions into runnable steps with checks and saved progress. Its example rejects a bad report and resumes the same run after a correction. [Runnable example](https://github.com/soin8293/workflow-creator/tree/main/examples)
 
+## License
+
+The five skills and demos in this repository are available under the [MIT License](LICENSE).
+
 ## AI assistance
 
 AI assistance contributed to packaging the skills, writing the documentation, and implementing the demo and checks. The maintainer is responsible for project decisions and for reviewing and validating contributions.
