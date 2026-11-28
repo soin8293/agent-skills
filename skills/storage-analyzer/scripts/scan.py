@@ -11,7 +11,7 @@ deletes anything.
 Output shape (same on both OSes):
 {
   "generated_at", "scan_seconds",
-  "system": {os, build, arch, user, home, filesystem,
+  "system": {os, build, arch, filesystem,
              disk_total, disk_used, disk_free, purgeable,
              disks: [{name, total, used, free}]},   # all volumes/drives
   "groups": { "<group>": [{name, path, size_kb, size_h}], ... }
@@ -126,8 +126,6 @@ def system_info_macos():
     brand = run(["sysctl", "-n", "machdep.cpu.brand_string"]).strip()
     info["arch"] = (f"Apple Silicon (arm64){' / ' + brand if brand else ''}"
                     if arch == "arm64" else f"{arch}{' / ' + brand if brand else ''}")
-    info["user"] = os.environ.get("USER", "") or run(["whoami"]).strip()
-    info["home"] = HOME
     total, used, free = "?", "?", "?"
     try:
         t, u, f = shutil.disk_usage("/")
@@ -240,8 +238,6 @@ def system_info_windows():
     ]
     info["build"] = platform.version()
     info["arch"] = os.environ.get("PROCESSOR_ARCHITECTURE", platform.machine())
-    info["user"] = os.environ.get("USERNAME", "")
-    info["home"] = os.environ.get("USERPROFILE", HOME)
     sysdrive = os.environ.get("SystemDrive", "C:") + "\\"
     total, used, free = "?", "?", "?"
     try:

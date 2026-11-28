@@ -93,6 +93,15 @@ class ScanTests(unittest.TestCase):
         self.assertEqual(info["directory_size_basis"], "logical")
         self.assertTrue(info["scan_limits"])
 
+    def test_system_summary_omits_account_fields(self):
+        with patch.object(SCAN, "run", return_value=""):
+            with patch.object(SCAN, "list_drives_windows", return_value=[]):
+                with patch.object(SCAN.shutil, "disk_usage", return_value=(4096, 2048, 2048)):
+                    for describe in (SCAN.system_info_windows, SCAN.system_info_macos):
+                        summary = describe()
+                        self.assertNotIn("user", summary)
+                        self.assertNotIn("home", summary)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,6 @@
 # Agent Skills
 
-Installable skills for coding agents that investigate problems, carry out fixes, and leave work someone else can verify. Maintained by Sorbarikor Inene (soin8293).
+Installable skills for coding agents that investigate problems, carry out fixes, and leave work someone else can verify. Maintained by soin8293.
 
 | Skill | Use it to |
 | --- | --- |
@@ -65,6 +65,8 @@ The offline demo bundles a fictional QA report, edits the source, and verifies t
 ## Install the skills
 
 Use the checkout above or download the repository ZIP. Copy the entire folder of each skill you want from `skills/` into your agent's skill discovery folder. For Codex, use `~/.agents/skills/` (on Windows, `%USERPROFILE%\.agents\skills\`) and open a new session. Keep any existing local version before replacing it.
+
+Installation is a file copy. The skill folders contain instructions, examples and helpers you run for a task. Storage reports and evidence cases can contain local file paths, so keep generated outputs in your workspace and review them before sharing.
 
 To confirm the install, open a fresh session and ask for the skill by name. Continuous Workflow only needs the host agent for the repair exercise. Operating a saved multi-agent run also requires the project's own runner and reviewer setup.
 
