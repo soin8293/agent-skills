@@ -1,0 +1,3 @@
+interface:
+  display_name: "Portable Review Bundle"
+  short_description: "Bundle selected source files with hashes and freshness"

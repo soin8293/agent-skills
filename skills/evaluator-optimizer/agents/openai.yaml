@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluator Optimizer"
+  short_description: "Improve plans and workflows from evidence"
+  default_prompt: "Use $evaluator-optimizer to improve this plan or workflow from recorded failures, compare a bounded candidate against the baseline, and preserve the evidence."
