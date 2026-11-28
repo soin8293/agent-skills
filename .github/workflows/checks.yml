@@ -13,5 +13,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: python -B -m unittest discover -s skills/portable-review-bundle/scripts -p "test_*.py" -v
+      - run: python -B -m unittest discover -s skills/gh-compact-pr-monitor/scripts -p "test_*.py" -v
+      - run: python -B -m unittest discover -s skills/website-release-checks/scripts -p "test_*.py" -v
       - run: python -B examples/review_bundle_demo.py

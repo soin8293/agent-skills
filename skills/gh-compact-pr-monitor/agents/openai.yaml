@@ -1,0 +1,4 @@
+interface:
+  display_name: "Compact GitHub Monitor"
+  short_description: "Compact PR and Actions transition checks"
+  default_prompt: "Use $gh-compact-pr-monitor to check this PR and report only meaningful run transitions."

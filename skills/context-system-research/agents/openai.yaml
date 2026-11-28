@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context System Research"
+  short_description: "Compare context methods without repeating prior work"
+  default_prompt: "Use $context-system-research to resolve the next open context-system decision using prior findings, existing components and source-backed evidence."

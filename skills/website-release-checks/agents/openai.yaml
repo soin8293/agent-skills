@@ -1,0 +1,3 @@
+interface:
+  display_name: "Website Release Checks"
+  short_description: "Verify scoped headers and reviewed website release bytes"

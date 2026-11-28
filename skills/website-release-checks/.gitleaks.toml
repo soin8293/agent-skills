@@ -1,0 +1,3 @@
+title = "Website Release Checks: defaults, no inherited exceptions"
+[extend]
+useDefault = true

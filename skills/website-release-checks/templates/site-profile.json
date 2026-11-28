@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "origin": "https://www.example.com",
+  "pages": [{"path": "/", "status": 200}],
+  "caa": {"enabled": false, "names": [], "expectedIssuers": []},
+  "artifactRoutes": {"index.html": "/"}
+}
