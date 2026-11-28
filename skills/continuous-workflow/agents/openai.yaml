@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuous Workflow"
+  short_description: "Continue authorized work through repair and review"
+  default_prompt: "Use $continuous-workflow to own this task through useful passes, executed checks, independent review and recovery, updating the project records without routine coaching."

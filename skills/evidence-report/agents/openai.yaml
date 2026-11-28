@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Report"
+  short_description: "Build evidence packets with redaction and export checks"
+  default_prompt: "Use $evidence-report to organize these records into a clear report in the required format, preserving originals and verifying the final exports."
