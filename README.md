@@ -41,6 +41,8 @@ python -B examples/evidence_report_demo.py evidence-demo-output
 
 Use a new output folder each time, or omit the folder to run with temporary files. The PNG and Word draft are available for inspection when you name an output folder. For a final PDF or attachment packet, render the Word draft and inspect every page using the tools described in the skill.
 
+To run the evidence regression suite, install `skills/evidence-report/requirements-test.txt` instead and run `python -B -m unittest discover -s skills/evidence-report/scripts`.
+
 ### Storage Analyzer demo
 
 ```sh
