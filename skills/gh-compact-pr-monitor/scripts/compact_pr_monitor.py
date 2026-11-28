@@ -469,10 +469,8 @@ def render_text(snapshot: dict[str, Any], unchanged: bool) -> str:
         )
     checks = []
     if local is not None:
-        checks.append(
-            f"local={'clean' if local['clean'] else f'dirty:{local['change_count']}'}"
-            f"@{short_sha(local['head'])}"
-        )
+        local_state = "clean" if local["clean"] else f"dirty:{local['change_count']}"
+        checks.append(f"local={local_state}@{short_sha(local['head'])}")
     if remote is not None:
         checks.append(f"remote={short_sha(remote['head'])}")
     checks.append(
