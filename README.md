@@ -1,6 +1,6 @@
 # Agent Skills
 
-Eight skills I made for coding agents. A skill gives your agent steps to follow. Pick one for a job you do often.
+Ten skills I made for coding agents. A skill gives your agent steps to follow. Pick one for a job you do often.
 
 Maintained by soin8293.
 
@@ -12,6 +12,7 @@ The demos use make-believe files. You can run them on your own computer.
 - **Make a report.** Hide a detail in a sample image. Put the new image in a Word draft. [Try Evidence Report](examples/README.md#make-a-report)
 - **Check disk space.** See which of two sample folders takes up more space. [Try Storage Analyzer](examples/README.md#check-disk-space)
 - **Check a set of files.** Pack up some files for review. Change a file and see the check fail. [Try Portable Review Bundle](examples/README.md#check-a-set-of-files)
+- **File a project note.** Save a copy and check that it matches the first file. [Try Project Document Intake](examples/README.md#file-a-project-note)
 
 ## Pick a skill
 
@@ -25,6 +26,8 @@ The demos use make-believe files. You can run them on your own computer.
 | [Context System Research](skills/context-system-research/SKILL.md) | Check how agents find and use project notes. |
 | [Compact GitHub PR Monitor](skills/gh-compact-pr-monitor/SKILL.md) | Find the first check that failed on GitHub. |
 | [Website Release Checks](skills/website-release-checks/SKILL.md) | Check that your site serves the files you shipped. |
+| [Project Document Intake](skills/project-document-intake/SKILL.md) | File new records and leave a link back to each source. |
+| [GitHub Coordination](skills/github-coordination/SKILL.md) | Get the latest work before you edit a shared repo. |
 
 ## Set up a skill
 

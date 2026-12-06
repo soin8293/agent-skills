@@ -60,6 +60,16 @@ python -B examples/review_bundle_demo.py
 
 The demo makes a set of files for review, then changes one source file. The check spots the change. A new set passes the check, and the first set stays intact until the demo ends.
 
+## File a project note
+
+```sh
+python -B skills/project-document-intake/scripts/capture_sources.py --source examples/project-intake/sample-note.txt --out intake-demo-output --captured 2026-01-01 --kind sample
+```
+
+Open `intake-demo-output`. It holds a copy of the note and a file called `MANIFEST.json`. The manifest gives you a way to check that the copy matches the first file. Run the same command again to see it keep the copy it already made.
+
+For your own work, use the date you made the copy. Keep the manifest with your private files. It includes the path to the first file.
+
 ## Set up a skill
 
 Copy the whole folder for the skill you want from `skills/` into your agent's skills folder. For Codex, that is `~/.agents/skills/` on macOS and Linux. On Windows, it is `%USERPROFILE%\.agents\skills\`. Keep a copy of any old version before you swap it out.
@@ -81,4 +91,5 @@ python -B -m unittest discover -s skills/storage-analyzer/scripts
 python -B -m unittest discover -s skills/portable-review-bundle/scripts
 python -B -m unittest discover -s skills/gh-compact-pr-monitor/scripts
 python -B -m unittest discover -s skills/website-release-checks/scripts
+python -B -m unittest discover -s skills/project-document-intake/scripts
 ```

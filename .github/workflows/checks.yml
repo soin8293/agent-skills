@@ -26,3 +26,4 @@ jobs:
       - run: python -B -m unittest discover -s skills/storage-analyzer/scripts -p "test_*.py" -v
       - run: python -B examples/evidence_report_demo.py
       - run: python -B examples/storage_analyzer_demo.py
+      - run: python -B -m unittest discover -s skills/project-document-intake/scripts -p "test_*.py" -v
